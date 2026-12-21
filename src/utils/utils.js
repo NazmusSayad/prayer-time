@@ -29,7 +29,7 @@ export const convertFrom24To12Format = (time24) => {
 export const requestNotificationPermission = () => {
   try {
     if (
-      Notification.permission !== 'denied' ||
+      Notification.permission !== 'denied' &&
       Notification.permission !== 'granted'
     ) {
       Notification.requestPermission()
